@@ -1,4 +1,4 @@
-CryptoViz — HTML Edition
+# CryptoViz — HTML Edition
 Real-Time Crypto Trading & Analytics Dashboard
 
 A zero-dependency, single-file cryptocurrency analytics dashboard built with vanilla HTML, CSS, and JavaScript. No build tools. No frameworks. No backend. Open the file in a browser and it runs.
